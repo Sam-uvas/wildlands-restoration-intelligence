@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-10-12T10:03:54.571585+00:00",
-  "last_updated_human": "2026-10-12 10:03 UTC",
+  "last_updated_utc": "2026-10-19T08:20:55.330738+00:00",
+  "last_updated_human": "2026-10-19 08:20 UTC",
   "total_sites": 50,
   "data_source": "Field monitoring + Sentinel-2 satellite (GEE)",
   "sites": [
@@ -10,8 +10,8 @@
       "latitude": -29.65336,
       "longitude": 30.98736,
       "vegetation_health": 91.0,
-      "satellite_health": 56.0,
-      "combined_health": 73.5,
+      "satellite_health": 56.2,
+      "combined_health": 73.6,
       "area_hectares": 12.5,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -19,7 +19,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -77,6 +77,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.503
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5528
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-01.png",
@@ -89,8 +93,8 @@
       "latitude": -29.61779,
       "longitude": 30.96655,
       "vegetation_health": 68.0,
-      "satellite_health": 71.1,
-      "combined_health": 69.5,
+      "satellite_health": 71.2,
+      "combined_health": 69.6,
       "area_hectares": 27.7,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -98,7 +102,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Improving",
-      "improvement_rate": 61.5,
+      "improvement_rate": 64.3,
       "prediction": "On track",
       "ndvi_history": [
         {
@@ -156,6 +160,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5446
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6297
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-02.png",
@@ -168,8 +176,8 @@
       "latitude": -29.65026,
       "longitude": 31.0,
       "vegetation_health": 72.0,
-      "satellite_health": 42.6,
-      "combined_health": 57.3,
+      "satellite_health": 42.8,
+      "combined_health": 57.4,
       "area_hectares": 18.0,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -177,7 +185,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -235,6 +243,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.4473
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4752
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-03.png",
@@ -247,8 +259,8 @@
       "latitude": -29.64368,
       "longitude": 30.95688,
       "vegetation_health": 87.0,
-      "satellite_health": 61.1,
-      "combined_health": 74.0,
+      "satellite_health": 60.8,
+      "combined_health": 73.9,
       "area_hectares": 21.2,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -256,7 +268,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Improving",
-      "improvement_rate": 69.2,
+      "improvement_rate": 71.4,
       "prediction": "On track",
       "ndvi_history": [
         {
@@ -314,6 +326,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.4658
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5385
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-04.png",
@@ -326,8 +342,8 @@
       "latitude": -29.64467,
       "longitude": 30.95672,
       "vegetation_health": 65.0,
-      "satellite_health": 55.8,
-      "combined_health": 60.4,
+      "satellite_health": 55.3,
+      "combined_health": 60.1,
       "area_hectares": 26.7,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -335,7 +351,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -393,6 +409,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.4341
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4947
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-05.png",
@@ -405,8 +425,8 @@
       "latitude": -29.64359,
       "longitude": 30.98264,
       "vegetation_health": 79.0,
-      "satellite_health": 54.0,
-      "combined_health": 66.5,
+      "satellite_health": 54.5,
+      "combined_health": 66.8,
       "area_hectares": 24.4,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -414,7 +434,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -472,6 +492,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5219
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5722
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-06.png",
@@ -484,8 +508,8 @@
       "latitude": -29.65429,
       "longitude": 30.99586,
       "vegetation_health": 83.0,
-      "satellite_health": 55.0,
-      "combined_health": 69.0,
+      "satellite_health": 55.3,
+      "combined_health": 69.2,
       "area_hectares": 32.6,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -493,7 +517,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -551,6 +575,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5233
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5582
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-07.png",
@@ -563,8 +591,8 @@
       "latitude": -29.6376,
       "longitude": 30.9903,
       "vegetation_health": 40.0,
-      "satellite_health": 75.7,
-      "combined_health": 57.9,
+      "satellite_health": 76.3,
+      "combined_health": 58.1,
       "area_hectares": 7.9,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -572,7 +600,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -630,6 +658,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.643
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.7107
         }
       ],
       "ndvi_image_url": "ndvi/WL-BUF-08.png",
@@ -642,8 +674,8 @@
       "latitude": -29.32817,
       "longitude": 30.30286,
       "vegetation_health": 28.0,
-      "satellite_health": 73.3,
-      "combined_health": 50.6,
+      "satellite_health": 72.7,
+      "combined_health": 50.4,
       "area_hectares": 5.5,
       "restoration_type": "Wetland",
       "invasive_species_cover": null,
@@ -651,7 +683,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -709,6 +741,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5752
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5872
         }
       ],
       "ndvi_image_url": "ndvi/WL-DAR-01.png",
@@ -721,8 +757,8 @@
       "latitude": -29.30263,
       "longitude": 30.25984,
       "vegetation_health": 46.0,
-      "satellite_health": 55.0,
-      "combined_health": 50.5,
+      "satellite_health": 52.6,
+      "combined_health": 49.3,
       "area_hectares": 24.9,
       "restoration_type": "Wetland",
       "invasive_species_cover": null,
@@ -730,7 +766,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 42.9,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -788,6 +824,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3902
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.3078
         }
       ],
       "ndvi_image_url": "ndvi/WL-DAR-02.png",
@@ -809,7 +849,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -867,6 +907,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.6478
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6663
         }
       ],
       "ndvi_image_url": "ndvi/WL-DAR-03.png",
@@ -879,8 +923,8 @@
       "latitude": -29.32607,
       "longitude": 30.30366,
       "vegetation_health": 86.0,
-      "satellite_health": 66.8,
-      "combined_health": 76.4,
+      "satellite_health": 66.4,
+      "combined_health": 76.2,
       "area_hectares": 23.0,
       "restoration_type": "Wetland",
       "invasive_species_cover": null,
@@ -888,7 +932,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -946,6 +990,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5253
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5644
         }
       ],
       "ndvi_image_url": "ndvi/WL-DAR-04.png",
@@ -967,7 +1015,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1025,6 +1073,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.7596
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6795
         }
       ],
       "ndvi_image_url": "ndvi/WL-DAR-05.png",
@@ -1037,8 +1089,8 @@
       "latitude": -29.30977,
       "longitude": 30.28387,
       "vegetation_health": 25.0,
-      "satellite_health": 94.3,
-      "combined_health": 59.6,
+      "satellite_health": 92.1,
+      "combined_health": 58.5,
       "area_hectares": 3.7,
       "restoration_type": "Wetland",
       "invasive_species_cover": null,
@@ -1046,7 +1098,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Improving",
-      "improvement_rate": 61.5,
+      "improvement_rate": 64.3,
       "prediction": "On track",
       "ndvi_history": [
         {
@@ -1104,6 +1156,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5174
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5614
         }
       ],
       "ndvi_image_url": "ndvi/WL-DAR-06.png",
@@ -1116,8 +1172,8 @@
       "latitude": -28.76053,
       "longitude": 29.38639,
       "vegetation_health": 59.0,
-      "satellite_health": 47.0,
-      "combined_health": 53.0,
+      "satellite_health": 47.4,
+      "combined_health": 53.2,
       "area_hectares": 5.0,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1125,7 +1181,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1183,10 +1239,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3577
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5173
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-01.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-01_report.pdf"
     },
     {
@@ -1195,8 +1255,8 @@
       "latitude": -28.76995,
       "longitude": 29.38664,
       "vegetation_health": 82.0,
-      "satellite_health": 46.8,
-      "combined_health": 64.4,
+      "satellite_health": 46.5,
+      "combined_health": 64.2,
       "area_hectares": 12.6,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1204,7 +1264,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1262,10 +1322,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3327
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4546
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-02.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-02_report.pdf"
     },
     {
@@ -1274,8 +1338,8 @@
       "latitude": -28.75676,
       "longitude": 29.40678,
       "vegetation_health": 34.0,
-      "satellite_health": 51.5,
-      "combined_health": 42.8,
+      "satellite_health": 50.7,
+      "combined_health": 42.4,
       "area_hectares": 16.1,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1283,7 +1347,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1341,10 +1405,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3147
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.434
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-03.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-03_report.pdf"
     },
     {
@@ -1353,8 +1421,8 @@
       "latitude": -28.76165,
       "longitude": 29.38548,
       "vegetation_health": 80.0,
-      "satellite_health": 47.0,
-      "combined_health": 63.5,
+      "satellite_health": 47.3,
+      "combined_health": 63.6,
       "area_hectares": 37.6,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1362,7 +1430,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1420,10 +1488,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3551
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5113
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-04.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-04_report.pdf"
     },
     {
@@ -1432,8 +1504,8 @@
       "latitude": -28.74454,
       "longitude": 29.4074,
       "vegetation_health": 33.0,
-      "satellite_health": 36.4,
-      "combined_health": 34.7,
+      "satellite_health": 36.7,
+      "combined_health": 34.9,
       "area_hectares": 8.5,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1441,7 +1513,7 @@
       "funding_status": "Demonstration dataset",
       "status": "critical",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1499,10 +1571,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.2444
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4456
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-05.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-05_report.pdf"
     },
     {
@@ -1511,7 +1587,7 @@
       "latitude": -28.76683,
       "longitude": 29.41146,
       "vegetation_health": 57.0,
-      "satellite_health": 49.9,
+      "satellite_health": 50.1,
       "combined_health": 53.5,
       "area_hectares": 16.4,
       "restoration_type": "Grassland",
@@ -1520,7 +1596,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1578,10 +1654,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3306
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5105
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-06.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-06_report.pdf"
     },
     {
@@ -1590,8 +1670,8 @@
       "latitude": -28.743,
       "longitude": 29.42448,
       "vegetation_health": 82.0,
-      "satellite_health": 44.3,
-      "combined_health": 63.1,
+      "satellite_health": 44.4,
+      "combined_health": 63.2,
       "area_hectares": 23.2,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1599,7 +1679,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1657,10 +1737,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3893
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4712
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-07.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-07_report.pdf"
     },
     {
@@ -1669,8 +1753,8 @@
       "latitude": -28.73286,
       "longitude": 29.40923,
       "vegetation_health": 46.0,
-      "satellite_health": 38.7,
-      "combined_health": 42.4,
+      "satellite_health": 39.0,
+      "combined_health": 42.5,
       "area_hectares": 31.5,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1678,7 +1762,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1736,10 +1820,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.2537
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4609
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-08.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-08_report.pdf"
     },
     {
@@ -1748,8 +1836,8 @@
       "latitude": -28.77339,
       "longitude": 29.38645,
       "vegetation_health": 48.0,
-      "satellite_health": 43.1,
-      "combined_health": 45.5,
+      "satellite_health": 42.0,
+      "combined_health": 45.0,
       "area_hectares": 14.0,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1757,7 +1845,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1815,10 +1903,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.2752
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.3567
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-09.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-09_report.pdf"
     },
     {
@@ -1827,8 +1919,8 @@
       "latitude": -28.76445,
       "longitude": 29.38839,
       "vegetation_health": 44.0,
-      "satellite_health": 47.4,
-      "combined_health": 45.7,
+      "satellite_health": 47.7,
+      "combined_health": 45.9,
       "area_hectares": 37.8,
       "restoration_type": "Grassland",
       "invasive_species_cover": null,
@@ -1836,7 +1928,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -1894,10 +1986,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3588
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5112
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-10.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-17",
       "report_url": "../reports/sites/WL-UTH-10_report.pdf"
     },
     {
@@ -1906,8 +2002,8 @@
       "latitude": -27.62927,
       "longitude": 32.05882,
       "vegetation_health": 75.0,
-      "satellite_health": 71.6,
-      "combined_health": 73.3,
+      "satellite_health": 71.0,
+      "combined_health": 73.0,
       "area_hectares": 26.9,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -1915,7 +2011,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Improving",
-      "improvement_rate": 69.2,
+      "improvement_rate": 64.3,
       "prediction": "On track",
       "ndvi_history": [
         {
@@ -1973,10 +2069,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.5725
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5715
         }
       ],
       "ndvi_image_url": "ndvi/WL-MKU-01.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-18",
       "report_url": "../reports/sites/WL-MKU-01_report.pdf"
     },
     {
@@ -1985,8 +2085,8 @@
       "latitude": -27.59927,
       "longitude": 32.03478,
       "vegetation_health": 42.0,
-      "satellite_health": 76.3,
-      "combined_health": 59.1,
+      "satellite_health": 74.7,
+      "combined_health": 58.4,
       "area_hectares": 19.4,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -1994,7 +2094,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Declining",
-      "improvement_rate": 38.5,
+      "improvement_rate": 35.7,
       "prediction": "Needs intervention",
       "ndvi_history": [
         {
@@ -2052,6 +2152,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5673
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5189
         }
       ],
       "ndvi_image_url": "ndvi/WL-MKU-02.png",
@@ -2064,17 +2168,17 @@
       "latitude": -27.63267,
       "longitude": 32.02824,
       "vegetation_health": 94.0,
-      "satellite_health": 64.5,
-      "combined_health": 79.2,
+      "satellite_health": 63.0,
+      "combined_health": 78.5,
       "area_hectares": 23.3,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
       "community_engagement": "Not specified",
       "funding_status": "Demonstration dataset",
       "status": "good",
-      "trend": "Declining",
-      "improvement_rate": 38.5,
-      "prediction": "Needs intervention",
+      "trend": "Stable",
+      "improvement_rate": 42.9,
+      "prediction": "Monitor closely",
       "ndvi_history": [
         {
           "date": "2025-08",
@@ -2131,6 +2235,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3468
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4487
         }
       ],
       "ndvi_image_url": "ndvi/WL-MKU-03.png",
@@ -2143,8 +2251,8 @@
       "latitude": -27.61577,
       "longitude": 32.02814,
       "vegetation_health": 56.0,
-      "satellite_health": 58.8,
-      "combined_health": 57.4,
+      "satellite_health": 58.1,
+      "combined_health": 57.0,
       "area_hectares": 36.1,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -2152,7 +2260,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -2210,6 +2318,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.4117
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4878
         }
       ],
       "ndvi_image_url": "ndvi/WL-MKU-04.png",
@@ -2222,8 +2334,8 @@
       "latitude": -27.63403,
       "longitude": 32.03497,
       "vegetation_health": 58.0,
-      "satellite_health": 52.5,
-      "combined_health": 55.2,
+      "satellite_health": 50.9,
+      "combined_health": 54.5,
       "area_hectares": 39.9,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -2231,7 +2343,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Declining",
-      "improvement_rate": 30.8,
+      "improvement_rate": 35.7,
       "prediction": "Needs intervention",
       "ndvi_history": [
         {
@@ -2289,10 +2401,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.2616
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.371
         }
       ],
       "ndvi_image_url": "ndvi/WL-MKU-05.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-16",
       "report_url": "../reports/sites/WL-MKU-05_report.pdf"
     },
     {
@@ -2301,8 +2417,8 @@
       "latitude": -27.64045,
       "longitude": 32.04048,
       "vegetation_health": 60.0,
-      "satellite_health": 52.1,
-      "combined_health": 56.0,
+      "satellite_health": 49.9,
+      "combined_health": 55.0,
       "area_hectares": 3.8,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -2310,7 +2426,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -2368,10 +2484,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3086
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.3152
         }
       ],
       "ndvi_image_url": "ndvi/WL-MKU-06.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-18",
       "report_url": "../reports/sites/WL-MKU-06_report.pdf"
     },
     {
@@ -2388,9 +2508,9 @@
       "community_engagement": "Not specified",
       "funding_status": "Demonstration dataset",
       "status": "good",
-      "trend": "Declining",
-      "improvement_rate": 38.5,
-      "prediction": "Needs intervention",
+      "trend": "Stable",
+      "improvement_rate": 42.9,
+      "prediction": "Monitor closely",
       "ndvi_history": [
         {
           "date": "2025-08",
@@ -2447,6 +2567,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.2902
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5475
         }
       ],
       "ndvi_image_url": "ndvi/WL-SOM-01.png",
@@ -2459,8 +2583,8 @@
       "latitude": -27.69182,
       "longitude": 31.54611,
       "vegetation_health": 63.0,
-      "satellite_health": 47.2,
-      "combined_health": 55.1,
+      "satellite_health": 45.7,
+      "combined_health": 54.4,
       "area_hectares": 16.5,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
@@ -2468,7 +2592,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -2526,6 +2650,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.295
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.3483
         }
       ],
       "ndvi_image_url": "ndvi/WL-SOM-02.png",
@@ -2538,8 +2666,8 @@
       "latitude": -27.66854,
       "longitude": 31.57481,
       "vegetation_health": 60.0,
-      "satellite_health": 56.4,
-      "combined_health": 58.2,
+      "satellite_health": 56.3,
+      "combined_health": 58.1,
       "area_hectares": 38.9,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
@@ -2547,7 +2675,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Declining",
-      "improvement_rate": 30.8,
+      "improvement_rate": 35.7,
       "prediction": "Needs intervention",
       "ndvi_history": [
         {
@@ -2605,6 +2733,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.2877
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.5352
         }
       ],
       "ndvi_image_url": "ndvi/WL-SOM-03.png",
@@ -2617,8 +2749,8 @@
       "latitude": -27.69443,
       "longitude": 31.56804,
       "vegetation_health": 94.0,
-      "satellite_health": 53.1,
-      "combined_health": 73.5,
+      "satellite_health": 53.5,
+      "combined_health": 73.8,
       "area_hectares": 29.4,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
@@ -2626,7 +2758,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -2684,6 +2816,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3231
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.558
         }
       ],
       "ndvi_image_url": "ndvi/WL-SOM-04.png",
@@ -2696,17 +2832,17 @@
       "latitude": -27.66815,
       "longitude": 31.55909,
       "vegetation_health": 81.0,
-      "satellite_health": 56.8,
-      "combined_health": 68.9,
+      "satellite_health": 56.3,
+      "combined_health": 68.7,
       "area_hectares": 12.1,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
       "community_engagement": "Not specified",
       "funding_status": "Demonstration dataset",
       "status": "good",
-      "trend": "Declining",
-      "improvement_rate": 38.5,
-      "prediction": "Needs intervention",
+      "trend": "Stable",
+      "improvement_rate": 42.9,
+      "prediction": "Monitor closely",
       "ndvi_history": [
         {
           "date": "2025-08",
@@ -2763,6 +2899,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3103
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4931
         }
       ],
       "ndvi_image_url": "ndvi/WL-SOM-05.png",
@@ -2775,8 +2915,8 @@
       "latitude": -27.68942,
       "longitude": 31.55705,
       "vegetation_health": 80.0,
-      "satellite_health": 63.9,
-      "combined_health": 72.0,
+      "satellite_health": 64.3,
+      "combined_health": 72.2,
       "area_hectares": 18.5,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
@@ -2784,7 +2924,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -2842,6 +2982,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3952
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6255
         }
       ],
       "ndvi_image_url": "ndvi/WL-SOM-06.png",
@@ -2854,8 +2998,8 @@
       "latitude": -26.92731,
       "longitude": 32.67769,
       "vegetation_health": 74.0,
-      "satellite_health": 95.1,
-      "combined_health": 84.5,
+      "satellite_health": 94.5,
+      "combined_health": 84.2,
       "area_hectares": 35.3,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -2863,7 +3007,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Improving",
-      "improvement_rate": 69.2,
+      "improvement_rate": 71.4,
       "prediction": "On track",
       "ndvi_history": [
         {
@@ -2921,10 +3065,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.665
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.7191
         }
       ],
       "ndvi_image_url": "ndvi/WL-BHE-01.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-16",
       "report_url": "../reports/sites/WL-BHE-01_report.pdf"
     },
     {
@@ -2933,8 +3081,8 @@
       "latitude": -26.94997,
       "longitude": 32.66817,
       "vegetation_health": 68.0,
-      "satellite_health": 94.5,
-      "combined_health": 81.2,
+      "satellite_health": 94.1,
+      "combined_health": 81.0,
       "area_hectares": 8.8,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -2942,7 +3090,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3000,10 +3148,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.6452
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.7384
         }
       ],
       "ndvi_image_url": "ndvi/WL-BHE-02.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-16",
       "report_url": "../reports/sites/WL-BHE-02_report.pdf"
     },
     {
@@ -3012,8 +3164,8 @@
       "latitude": -26.93147,
       "longitude": 32.70063,
       "vegetation_health": 48.0,
-      "satellite_health": 69.6,
-      "combined_health": 58.8,
+      "satellite_health": 69.7,
+      "combined_health": 58.9,
       "area_hectares": 13.3,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -3021,7 +3173,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3079,10 +3231,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.4651
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6217
         }
       ],
       "ndvi_image_url": "ndvi/WL-BHE-03.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-16",
       "report_url": "../reports/sites/WL-BHE-03_report.pdf"
     },
     {
@@ -3091,8 +3247,8 @@
       "latitude": -26.94455,
       "longitude": 32.68695,
       "vegetation_health": 94.0,
-      "satellite_health": 78.4,
-      "combined_health": 86.2,
+      "satellite_health": 78.0,
+      "combined_health": 86.0,
       "area_hectares": 7.8,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -3100,7 +3256,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3158,10 +3314,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.5264
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6331
         }
       ],
       "ndvi_image_url": "ndvi/WL-BHE-04.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-16",
       "report_url": "../reports/sites/WL-BHE-04_report.pdf"
     },
     {
@@ -3170,8 +3330,8 @@
       "latitude": -26.94803,
       "longitude": 32.69313,
       "vegetation_health": 57.0,
-      "satellite_health": 73.7,
-      "combined_health": 65.3,
+      "satellite_health": 73.8,
+      "combined_health": 65.4,
       "area_hectares": 31.6,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -3179,7 +3339,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3237,10 +3397,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.4258
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.652
         }
       ],
       "ndvi_image_url": "ndvi/WL-BHE-05.png",
-      "ndvi_image_date": "2026-10-09",
+      "ndvi_image_date": "2026-10-16",
       "report_url": "../reports/sites/WL-BHE-05_report.pdf"
     },
     {
@@ -3249,8 +3413,8 @@
       "latitude": -29.57497,
       "longitude": 30.37152,
       "vegetation_health": 40.0,
-      "satellite_health": 72.0,
-      "combined_health": 56.0,
+      "satellite_health": 71.8,
+      "combined_health": 55.9,
       "area_hectares": 14.3,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -3258,7 +3422,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3316,6 +3480,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5652
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6121
         }
       ],
       "ndvi_image_url": "ndvi/WL-FER-01.png",
@@ -3328,7 +3496,7 @@
       "latitude": -29.52855,
       "longitude": 30.34597,
       "vegetation_health": 84.0,
-      "satellite_health": 78.4,
+      "satellite_health": 78.3,
       "combined_health": 81.2,
       "area_hectares": 35.4,
       "restoration_type": "Forest",
@@ -3337,7 +3505,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3395,6 +3563,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.5624
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6604
         }
       ],
       "ndvi_image_url": "ndvi/WL-FER-02.png",
@@ -3407,7 +3579,7 @@
       "latitude": -29.55962,
       "longitude": 30.38658,
       "vegetation_health": 36.0,
-      "satellite_health": 29.3,
+      "satellite_health": 29.2,
       "combined_health": 32.6,
       "area_hectares": 4.2,
       "restoration_type": "Forest",
@@ -3416,7 +3588,7 @@
       "funding_status": "Demonstration dataset",
       "status": "critical",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3474,6 +3646,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3262
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.3643
         }
       ],
       "ndvi_image_url": "ndvi/WL-FER-03.png",
@@ -3486,8 +3662,8 @@
       "latitude": -29.52765,
       "longitude": 30.3889,
       "vegetation_health": 85.0,
-      "satellite_health": 59.6,
-      "combined_health": 72.3,
+      "satellite_health": 58.1,
+      "combined_health": 71.5,
       "area_hectares": 5.3,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -3495,7 +3671,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3553,6 +3729,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.3932
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.4187
         }
       ],
       "ndvi_image_url": "ndvi/WL-FER-04.png",
@@ -3565,8 +3745,8 @@
       "latitude": -29.57154,
       "longitude": 30.3693,
       "vegetation_health": 67.0,
-      "satellite_health": 87.0,
-      "combined_health": 77.0,
+      "satellite_health": 86.4,
+      "combined_health": 76.7,
       "area_hectares": 30.9,
       "restoration_type": "Forest",
       "invasive_species_cover": null,
@@ -3574,7 +3754,7 @@
       "funding_status": "Demonstration dataset",
       "status": "good",
       "trend": "Stable",
-      "improvement_rate": 53.8,
+      "improvement_rate": 57.1,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3632,6 +3812,10 @@
         {
           "date": "2026-09",
           "ndvi": 0.6267
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.669
         }
       ],
       "ndvi_image_url": "ndvi/WL-FER-05.png",
@@ -3644,17 +3828,17 @@
       "latitude": -28.26858,
       "longitude": 31.89329,
       "vegetation_health": 33.0,
-      "satellite_health": 68.8,
-      "combined_health": 50.9,
+      "satellite_health": 69.0,
+      "combined_health": 51.0,
       "area_hectares": 20.1,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
       "community_engagement": "Not specified",
       "funding_status": "Demonstration dataset",
       "status": "warning",
-      "trend": "Declining",
-      "improvement_rate": 38.5,
-      "prediction": "Needs intervention",
+      "trend": "Stable",
+      "improvement_rate": 42.9,
+      "prediction": "Monitor closely",
       "ndvi_history": [
         {
           "date": "2025-08",
@@ -3711,10 +3895,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3784
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.631
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-01.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-18",
       "report_url": "../reports/sites/WL-SON-01_report.pdf"
     },
     {
@@ -3723,8 +3911,8 @@
       "latitude": -28.26175,
       "longitude": 31.88249,
       "vegetation_health": 28.0,
-      "satellite_health": 68.8,
-      "combined_health": 48.4,
+      "satellite_health": 69.6,
+      "combined_health": 48.8,
       "area_hectares": 35.2,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
@@ -3732,7 +3920,7 @@
       "funding_status": "Demonstration dataset",
       "status": "warning",
       "trend": "Stable",
-      "improvement_rate": 46.2,
+      "improvement_rate": 50.0,
       "prediction": "Monitor closely",
       "ndvi_history": [
         {
@@ -3790,10 +3978,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.363
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6926
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-02.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-18",
       "report_url": "../reports/sites/WL-SON-02_report.pdf"
     },
     {
@@ -3802,17 +3994,17 @@
       "latitude": -28.26441,
       "longitude": 31.87616,
       "vegetation_health": 56.0,
-      "satellite_health": 64.6,
-      "combined_health": 60.3,
+      "satellite_health": 65.2,
+      "combined_health": 60.6,
       "area_hectares": 22.5,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
       "community_engagement": "Not specified",
       "funding_status": "Demonstration dataset",
       "status": "good",
-      "trend": "Declining",
-      "improvement_rate": 38.5,
-      "prediction": "Needs intervention",
+      "trend": "Stable",
+      "improvement_rate": 42.9,
+      "prediction": "Monitor closely",
       "ndvi_history": [
         {
           "date": "2025-08",
@@ -3869,10 +4061,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3443
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6376
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-03.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-18",
       "report_url": "../reports/sites/WL-SON-03_report.pdf"
     },
     {
@@ -3881,17 +4077,17 @@
       "latitude": -28.26494,
       "longitude": 31.8915,
       "vegetation_health": 27.0,
-      "satellite_health": 71.1,
-      "combined_health": 49.0,
+      "satellite_health": 71.2,
+      "combined_health": 49.1,
       "area_hectares": 13.8,
       "restoration_type": "Savanna",
       "invasive_species_cover": null,
       "community_engagement": "Not specified",
       "funding_status": "Demonstration dataset",
       "status": "warning",
-      "trend": "Declining",
-      "improvement_rate": 38.5,
-      "prediction": "Needs intervention",
+      "trend": "Stable",
+      "improvement_rate": 42.9,
+      "prediction": "Monitor closely",
       "ndvi_history": [
         {
           "date": "2025-08",
@@ -3948,10 +4144,14 @@
         {
           "date": "2026-09",
           "ndvi": 0.3884
+        },
+        {
+          "date": "2026-10",
+          "ndvi": 0.6367
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-04.png",
-      "ndvi_image_date": "2026-10-11",
+      "ndvi_image_date": "2026-10-18",
       "report_url": "../reports/sites/WL-SON-04_report.pdf"
     }
   ]

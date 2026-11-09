@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-11-02T10:22:54.463006+00:00",
-  "last_updated_human": "2026-11-02 10:22 UTC",
+  "last_updated_utc": "2026-11-09T10:42:42.347323+00:00",
+  "last_updated_human": "2026-11-09 10:42 UTC",
   "total_sites": 50,
   "data_source": "Field monitoring + Sentinel-2 satellite (GEE)",
   "sites": [
@@ -1246,7 +1246,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-01.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-01_report.pdf"
     },
     {
@@ -1329,7 +1329,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-02.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-02_report.pdf"
     },
     {
@@ -1412,7 +1412,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-03.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-03_report.pdf"
     },
     {
@@ -1495,7 +1495,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-04.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-04_report.pdf"
     },
     {
@@ -1578,7 +1578,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-05.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-05_report.pdf"
     },
     {
@@ -1661,7 +1661,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-06.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-06_report.pdf"
     },
     {
@@ -1744,7 +1744,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-07.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-07_report.pdf"
     },
     {
@@ -1827,7 +1827,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-08.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-08_report.pdf"
     },
     {
@@ -1910,7 +1910,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-09.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-09_report.pdf"
     },
     {
@@ -1993,7 +1993,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-UTH-10.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-06",
       "report_url": "../reports/sites/WL-UTH-10_report.pdf"
     },
     {
@@ -3902,7 +3902,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-01.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-05",
       "report_url": "../reports/sites/WL-SON-01_report.pdf"
     },
     {
@@ -3985,7 +3985,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-02.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-05",
       "report_url": "../reports/sites/WL-SON-02_report.pdf"
     },
     {
@@ -4068,7 +4068,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-03.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-05",
       "report_url": "../reports/sites/WL-SON-03_report.pdf"
     },
     {
@@ -4151,7 +4151,7 @@
         }
       ],
       "ndvi_image_url": "ndvi/WL-SON-04.png",
-      "ndvi_image_date": "2026-10-31",
+      "ndvi_image_date": "2026-11-05",
       "report_url": "../reports/sites/WL-SON-04_report.pdf"
     }
   ]
